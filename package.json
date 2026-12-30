@@ -1,0 +1,8 @@
+{
+  "name": "maker", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": {
+    "build": "node build.mjs", "check": "tsc -p .",
+    "test": "esbuild test/core.test.ts test/io.test.ts test/more.test.ts --bundle --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=error && node --test .test/*.mjs"
+  },
+  "devDependencies": { "@types/three": "^0.170.0", "esbuild": "^0.25.0", "fflate": "^0.8.2", "three": "^0.170.0", "three-mesh-bvh": "^0.8.0", "typescript": "^5.7.0" }
+}
